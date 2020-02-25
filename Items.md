@@ -14,3 +14,6 @@ Mit dem Command chasch du nahluege was für Items du hesch und wievil
 
 - schenk {item}{user}{amount}
 Mit dem Command chascch du Items verschenke
+
+- sell {item}{amount}
+Mit dem Command chasch du Items verkaufe. Du chunsch nüme alli Coins über, wo du usghe hesch, aber immerhin es paar
